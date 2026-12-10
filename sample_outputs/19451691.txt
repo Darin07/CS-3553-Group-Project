@@ -1,0 +1,19 @@
+[19451691] 2 distinct mutations extracted
+[19451691] candidate proteins: ['P49917', 'Q8BTF7']
+[19451691] 1/2 mutations validated against a sequence
+Mutations:
+{'mutation': 'Y288C', 'wt': 'Y', 'pos': 288, 'mut': 'C', 'protein': {'accession': 'P49917', 'gene': 'LIG4', 'shift': 0, 'uniprot_pos': 288, 'n_valid': 2}, 'impact': {'label': 'neutral', 'scores': {'positive': 0.9998834729194641, 'negative': 0.9999089241027832}, 'sentence': 'We recently identified a viable mouse strain with a Y288C hypomorphic mutation in the Lig4  gene'}, 'go_terms': []}
+	{'start': 1306, 'end': 1311, 'sentence': 'We recently identified a viable mouse strain with a Y288C hypomorphic mutation in the Lig4  gene'}
+	{'start': 12253, 'end': 12258, 'sentence': 'The mice carry a Y288C substitution in  the catalytic domain of LigIV, which reduces in vivo LigIV activity at least 10-fold and severely impairs the repair of DNA breaks  Table 1 Reduced lymphocyte numbers in the blood and peripheral lymphoid organs of Lig4Y288C mice Genotype   Total nucleated cells (%)         Cell count/105 per mouse     Blood      Spleen     Mesenteric lymph nodes  Peritoneum   B cell  CD4+   CD8+   B cell  CD4+   CD8+   B cell  CD4+   CD8+   B2 cell  B1 cell      T cell  T cell    T cell  T cell    T cell  T cell  WT\t 31 ± 5\t 12 ± 2\t 5'}
+	{'start': 19330, 'end': 19335, 'sentence': '(D) IgG+ cells as a percentage of the highly proliferated CFSE-low  CD19+ B cells in Lig4Y288C-VHL, WT-VHL, Lig4+/Y288C-VHL (Lig4het), and Rag1–/–-VHL cultures at day 4 of in vitro stimulation'}
+	{'start': 37756, 'end': 37761, 'sentence': 'The Lig4Y288C mouse strain carries a hypomorphic Y288C  mutation in the Lig4 gene on the C57BL/6J strain background (27)'}
+https://www.ncbi.nlm.nih.gov/Structure/icn3d/full.html?pdbid=1IK9&command=select%20.A%3A288%20%7C%20name%20Y288C_site
+
+{'mutation': 'R172P', 'wt': 'R', 'pos': 172, 'mut': 'P', 'protein': None, 'impact': {'label': 'negative', 'scores': {'positive': 0.710805356502533, 'negative': 0.999902069568634}, 'sentence': 'Furthermore, Lig4–/–p53R172P/R172P mice with a defect in  DNA damage apoptosis induction but normal cell-cycle arrest  are tumor free (56)'}, 'go_terms': []}
+	{'start': 35584, 'end': 35589, 'sentence': 'Furthermore, Lig4–/–p53R172P/R172P mice with a defect in  DNA damage apoptosis induction but normal cell-cycle arrest  are tumor free (56)'}
+No associated protein found for mutation
+
+
+Proteins:
+{'accession': 'P49917', 'gene': 'LIG4', 'organism': 'Homo sapiens', 'names': ['DNA ligase IV', 'LIG4'], 'likely_shifts': [], 'shift': 0, 'name_positions': [241, 966, 2266, 46911, 47030, 47278, 47676, 47822, 48112, 48254, 48584, 48741, 50340, 50580, 53610, 53992, 981, 1150, 1340, 2694, 3410, 3677, 3851, 4593, 4758, 5247, 6313, 7437, 8859, 10862, 19324, 23241, 25070, 25427, 27398, 28128, 28724, 29192, 32901, 34761, 34832, 34968, 35568, 37779, 47509, 47973, 54026, 55251]}
+{'accession': 'Q8BTF7', 'gene': 'Lig4', 'organism': 'Mus musculus', 'names': ['Lig4'], 'likely_shifts': [], 'shift': 0, 'name_positions': [981, 1150, 1340, 2694, 3410, 3677, 3851, 4593, 4758, 5247, 6313, 7437, 8859, 10862, 19324, 23241, 25070, 25427, 27398, 28128, 28724, 29192, 32901, 34761, 34832, 34968, 35568, 37779, 47509, 47973, 54026, 55251]}
